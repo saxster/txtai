@@ -1,8 +1,9 @@
 # GitHub Actions minimal build
 name: minimal
 
-on: ["push", "pull_request"]
-
+on:
+  push:
+    branches: [main]
 jobs:
   deploy:
     runs-on: ubuntu-latest
